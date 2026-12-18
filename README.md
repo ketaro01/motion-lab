@@ -2,7 +2,7 @@
 
 React, Vite, TypeScript로 만든 웹 애니메이션 포트폴리오입니다. **Animation**에서는 **Life Points**와 **Typing**을, **Chart**에서는 **Transaction Speed**를 볼 수 있습니다. **Effect**는 비워 두었습니다.
 
-[Motion Lab 열기](https://ketaro01.github.io/animation_portfolio/)
+[Motion Lab 열기](https://ketaro01.github.io/motion-lab/)
 
 ## 실행
 
@@ -19,9 +19,9 @@ npm run dev
 
 내부 탭은 작품별 주소를 가집니다. 탭에 키보드 포커스가 있으면 좌우 방향키로 이동하거나 Home과 End로 처음과 끝을 선택합니다. 탭이 화면을 넘으면 가로 스크롤과 이동 버튼을 사용할 수 있습니다. 같은 카테고리 안에서 탭을 바꿔도 각 작품의 편집 상태가 유지됩니다.
 
-- [01 Life Points](https://ketaro01.github.io/animation_portfolio/#animation/life-points)
-- [02 Typing](https://ketaro01.github.io/animation_portfolio/#animation/typing)
-- [Chart · 01 Transaction Speed](https://ketaro01.github.io/animation_portfolio/#chart/transaction-speed)
+- [01 Life Points](https://ketaro01.github.io/motion-lab/#animation/life-points)
+- [02 Typing](https://ketaro01.github.io/motion-lab/#animation/typing)
+- [Chart · 01 Transaction Speed](https://ketaro01.github.io/motion-lab/#chart/transaction-speed)
 
 ## Transaction Speed
 
@@ -122,4 +122,4 @@ npm run preview
 
 테스트는 포인트의 프레임별 값과 입력 범위, 두벌식 조합 순서, 한영 혼합 문자열과 이모지 처리, 트랜잭션의 시간 구간과 집계 및 디스크 배분을 검사합니다. 빌드 시 TypeScript 검사를 수행하고 `dist/`에 정적 파일을 생성합니다.
 
-`main` 브랜치에 푸시하면 [GitHub Actions](https://github.com/ketaro01/animation_portfolio/actions/workflows/pages.yml)가 테스트와 빌드를 실행합니다. 두 단계가 모두 통과하면 `dist/`의 정적 파일만 GitHub Pages에 배포합니다. 같은 워크플로를 수동으로 실행해 다시 배포할 수도 있습니다.
+`main` 브랜치에 푸시하면 [GitHub Actions](https://github.com/ketaro01/motion-lab/actions/workflows/pages.yml)가 테스트와 빌드를 실행합니다. 두 단계가 모두 통과하면 `dist/`의 정적 파일만 GitHub Pages에 배포합니다. 같은 워크플로를 수동으로 실행해 다시 배포할 수도 있습니다.
