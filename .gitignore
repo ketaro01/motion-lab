@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+.reference/
+/env/
+*.local
+*.tsbuildinfo
+*.log
+.DS_Store
+Thumbs.db
